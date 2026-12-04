@@ -30,6 +30,34 @@ test('print copies and missing pages are excluded from indexing',async({page,req
  const response=await request.get('/robots.txt');expect(await response.text()).toContain('Sitemap: https://largeprintcrosswords.com/sitemap.xml');
 });
 
+test('mobile breadcrumb links have room to tap and long titles wrap',async({page})=>{
+ const longest=puzzles.reduce((a,b)=>a.title.length>=b.title.length?a:b);
+ await page.setViewportSize({width:320,height:820});
+ for(const [path,title] of [[`/crosswords/${longest.id}/`,longest.title],['/gardening-crosswords/','Gardening']]){
+  await page.goto(path);
+  const breadcrumb=page.getByRole('navigation',{name:'Breadcrumb',exact:true});
+  await expect(breadcrumb).toHaveCSS('font-size','16px');
+  const home=breadcrumb.getByRole('link',{name:'Home',exact:true});
+  const collection=breadcrumb.getByRole('link',{name:'Crosswords',exact:true});
+  for(const link of [home,collection]){
+   const target=await link.boundingBox();
+   expect(target?.height).toBeGreaterThanOrEqual(44);
+   expect(target?.width).toBeGreaterThanOrEqual(44);
+  }
+  const fits=await breadcrumb.evaluate(element=>{
+   const {left,right}=element.getBoundingClientRect();
+   return [...element.children].every(child=>[...child.getClientRects()].every(box=>box.left>=left-1&&box.right<=right+1));
+  });
+  expect(fits).toBe(true);
+  await expect(breadcrumb.locator('[aria-current="page"]')).toHaveText(title);
+  await home.focus();
+  await page.keyboard.press('Tab');
+  await expect(collection).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/\/crosswords\/$/);
+ }
+});
+
 test('compact directories and the text index work without scripts',async({browser,request})=>{
  test.setTimeout(90_000);
  const initial=puzzles.slice(0,catalogPageSize);

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev --host 0.0.0.0",
-    "build": "node scripts/validate-puzzles.mjs && node scripts/audit-content.mjs && ASTRO_TELEMETRY_DISABLED=1 astro build && node scripts/audit-seo.mjs",
+    "build": "node scripts/validate-puzzles.mjs && node scripts/audit-content.mjs && ASTRO_TELEMETRY_DISABLED=1 astro build && node scripts/audit-seo.mjs && node scripts/starter-print-pack.mjs --check",
     "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview --host 0.0.0.0",
     "test": "node scripts/validate-puzzles.mjs",
     "test:e2e": "playwright test",

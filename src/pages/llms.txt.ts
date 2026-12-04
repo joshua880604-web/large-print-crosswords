@@ -11,7 +11,7 @@ The collection contains ${puzzles.length} independently playable puzzles across 
 
 Online play includes optional hints, larger clues and squares, and an on-screen keyboard. Sound starts off. There is no timer or required account. Puzzle progress and preferences are stored in the player's browser when local storage is available.
 
-Printing defaults to 18pt clues and a larger grid on two US Letter pages. A compact 13pt one-page layout is also available. Puzzle and answer sheets are separate. Use portrait orientation and 100% scale; the browser's Print / Save as PDF dialog creates the PDF. Choose up to ten games on /print-pack/ to prepare a group with separate answers after the puzzles. The site does not provide a library of pre-generated PDF downloads.
+Printing defaults to 18pt clues and a larger grid on two US Letter pages. A compact 13pt one-page layout is also available. Puzzle and answer sheets are separate. For individual sheets and custom packs, use the browser's Print / Save as PDF dialog with portrait orientation and 100% scale. Choose up to ten games on /print-pack/ to prepare a group with separate answers after the puzzles. The printable directory offers one free three-puzzle starter PDF for direct download, with 18pt clues and answers at the end.
 
 The canonical site is https://largeprintcrosswords.com/. Individual games use permanent /crosswords/{slug}/ URLs. The daily selection rotates through the existing collection; it does not create a new puzzle each day. Collection search and theme parameters filter the same games. Print sheets and previous editions are utility copies, with their own noindex directives.
 

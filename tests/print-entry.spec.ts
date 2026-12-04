@@ -1,5 +1,6 @@
 import {test,expect} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
+import starterPack from '../src/data/starter-print-pack.json' with {type:'json'};
 
 test('print directory opens the sheet directly and keeps answers and play separate',async({page,browser})=>{
  test.setTimeout(90_000);
@@ -29,6 +30,18 @@ test('print directory opens the sheet directly and keeps answers and play separa
   // This check exercises the catalog links and printable sheet.
   await context.route('**/previews/*.svg',route=>route.abort());
   const plain=await context.newPage();await plain.goto('/printable/',{waitUntil:'domcontentloaded'});
+  const starter=plain.getByRole('region',{name:'Free 3-puzzle PDF'});
+  await expect(starter).toContainText('18pt clues');
+  const link=starter.getByRole('link',{name:'Download free PDF'});
+  const pdfUrl=`/downloads/${starterPack.filename}`;
+  await expect(link).toHaveAttribute('href',pdfUrl);
+  const pdf=await plain.request.get(pdfUrl);
+  expect(pdf.ok()).toBeTruthy();
+  expect(pdf.headers()['content-type']).toContain('application/pdf');
+  expect((await pdf.body()).subarray(0,5).toString()).toBe('%PDF-');
+  const [download]=await Promise.all([plain.waitForEvent('download'),link.click()]);
+  expect(download.suggestedFilename()).toBe(starterPack.filename);
+  expect(await download.failure()).toBeNull();
   const featured=plain.getByRole('region',{name:'Featured puzzles to print'});
   await expect(featured.getByRole('heading',{level:3})).toHaveText(['Gardening','Nostalgia','Food']);
   await expect(featured.locator('li > p')).toHaveCount(6);
