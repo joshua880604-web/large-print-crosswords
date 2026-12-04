@@ -6,7 +6,7 @@
     "words": [
       [
         "HISS",
-        "Continuous rushing sound like escaping air"
+        "Steady shushing sound heard behind some old recordings"
       ],
       [
         "NOISE",
@@ -46,7 +46,7 @@
       ],
       [
         "PAUSE",
-        "To stop playback temporarily while keeping one's place"
+        "Stop a recording for a moment, ready to continue"
       ],
       [
         "EAR",
@@ -57,7 +57,8 @@
       "HISS",
       "NOISE",
       "QUIET"
-    ]
+    ],
+    "solvingTip": "Start with 9 Down, the body part used to hear, or 8 Across, the sound made when speaking. Then try the background sound at 4 Down."
   },
   {
     "id": "sounds-of-the-recording-room-2",
@@ -222,7 +223,7 @@
       ],
       [
         "LISTEN",
-        "To pay attention to a group\u2019s singing"
+        "To pay attention to a group’s singing"
       ],
       [
         "PAIR",

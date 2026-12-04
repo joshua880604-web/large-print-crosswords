@@ -9004,11 +9004,13 @@
   },
   "sounds-of-the-recording-room": {
     "revision": 1,
-    "solvingTip": "At 4 Down, look for the background sound that resembles escaping air. At 10 Across, think of the kind of recording material it can be heard on.",
+    "solvingTip": "Start with 9 Down, the body part used to hear, or 8 Across, the sound made when speaking. Then try the background sound at 4 Down.",
     "clues": {
       "TAPE": "Magnetic strip that holds an old recording",
       "TRACK": "One recorded item you can choose to hear",
-      "SOFT": "Quiet in volume"
+      "SOFT": "Quiet in volume",
+      "PAUSE": "Stop a recording for a moment, ready to continue",
+      "HISS": "Steady shushing sound heard behind some old recordings"
     }
   },
   "spring-outdoor-get-together": {
@@ -12862,6 +12864,96 @@
     },
     "notes": {
       "BIGBEND": "The Rio Grande makes the bend that gives Big Bend National Park its name. Enter BIGBEND without the space."
+    }
+  },
+  "music-behind-the-scenes-4": {
+    "revision": 1,
+    "focus": "A recording desk combines sounds from microphones and instruments. This puzzle includes studio terms for its controls and connections.",
+    "solvingTip": "Try 1 Down, the wire that carries sound between pieces of equipment, or 3 Down, the control that silences one part of the recording.",
+    "clues": {
+      "ENGINEER": "Recording studio worker who sets up and runs the sound equipment",
+      "CONSOLE": "Desk with controls for blending recorded sounds",
+      "OUTPUT": "Connection through which sound leaves the recording desk",
+      "CABLE": "Covered wire connecting pieces of sound equipment",
+      "INPUT": "Connection through which sound enters the recording desk",
+      "METER": "Display showing how strong a sound signal is",
+      "FADER": "Slider used to raise or lower the level of a recorded sound",
+      "MUTE": "Silence one part of a recording using a button",
+      "GAIN": "Amount by which an electrical sound signal is strengthened",
+      "PAN": "Control that places a recorded sound to the left or right",
+      "MIX": "Blend of voices and instruments in a recording"
+    },
+    "notes": {
+      "INPUT": "A microphone sends sound into the desk through an input. An output sends sound onward to a speaker or recorder.",
+      "METER": "A meter shows the sound level so the person recording can spot a signal that is too strong."
+    }
+  },
+  "winds-and-bellows-3": {
+    "revision": 1,
+    "focus": "This puzzle looks at a saxophone and the objects used to hold and play it. Some clues use instrument parts and saxophone sizes that a player may recognize.",
+    "solvingTip": "Start with 7 Down, the support used when the instrument is put down, or 3 Down, the band worn around the player's neck.",
+    "clues": {
+      "SAXOPHONE": "Jazz instrument usually made of brass and played with a single reed",
+      "AIR": "What the player blows into the instrument",
+      "KEY": "Metal lever a player presses to open or close a sound hole",
+      "STRAP": "Band worn around the neck to support the instrument"
+    },
+    "notes": {
+      "SAXOPHONE": "A vibrating reed starts the sound in a saxophone. That is why it belongs to the woodwind family, even with a metal body.",
+      "STRAP": "The strap helps carry the instrument's weight while the player holds it."
+    }
+  },
+  "keyboard-sounds": {
+    "revision": 2,
+    "focus": "In this church setting, an organ accompanies a hymn. The clues cover the player's seat, the keyboard, and the way air makes the pipes sound.",
+    "solvingTip": "Start with 2 Down, the player's seat, or 4 Down, a lever pressed by a finger. Both answers describe parts you can picture beside the organ.",
+    "clues": {
+      "MUSIC": "Sounds arranged into tunes and rhythms",
+      "BENCH": "Long seat used by the organ player",
+      "PIPE": "Tube through which air flows to make an organ sound",
+      "AIR": "What flows through the organ's pipes to make sound",
+      "KEY": "One lever pressed by the organ player's finger"
+    },
+    "notes": {
+      "CHURCH": "The hymn in this puzzle is sung in a church. Organs are also played in concert halls and other settings.",
+      "BENCH": "An organ bench gives the player room to sit at the keyboard.",
+      "ORGAN": "In a pipe organ, air moves through the pipes to make musical notes."
+    }
+  },
+  "strings-and-picking-3": {
+    "revision": 1,
+    "focus": "A violin bow has hair stretched along a wooden stick. The puzzle includes words for holding, moving, and adjusting it, plus two terms used by string players.",
+    "solvingTip": "Start with 1 Down, the container for the instrument, or 11 Across, the part held by the player. The two answers about adjusting the bow hair describe opposite actions.",
+    "clues": {
+      "TIGHTEN": "Make the bow hair more taut",
+      "LOOSEN": "Make the bow hair less taut",
+      "ROSIN": "Sticky substance from tree resin rubbed on bow hair",
+      "SCREW": "Part turned to adjust how tightly the bow hair is stretched",
+      "STROKE": "One movement of a bow across a violin string",
+      "BOW": "Stick strung with hair and drawn across a violin's strings"
+    },
+    "notes": {
+      "ROSIN": "Rosin helps the bow hair grip a violin string so that it vibrates.",
+      "SCREW": "Turning the screw moves the bow's lower fitting and adjusts the stretch of its hair.",
+      "FROG": "The frog is the fitting near the player's hand. One end of the bow hair is attached to it."
+    }
+  },
+  "records-and-listening-2": {
+    "revision": 1,
+    "focus": "A record cover can show the artist, the album name, and a song list. Other printed details identify people who helped make the recording.",
+    "solvingTip": "Start with 9 Across, the album's name, or 8 Down, the printed sequence of songs. Their letters can help with the recording roles.",
+    "clues": {
+      "PRODUCER": "Person who helps guide how an album is recorded",
+      "CREDIT": "Printed mention of a person's work on an album",
+      "PHOTO": "Short word for a picture taken with a camera",
+      "TITLE": "Name printed on the front of an album",
+      "LIST": "Song names written one after another",
+      "ART": "Pictures and designs on an album cover"
+    },
+    "notes": {
+      "PRODUCER": "A producer may help choose songs, plan sessions, or shape the recorded sound. The job varies from one album to another.",
+      "PORTRAIT": "Some album covers show a picture of the singer or band.",
+      "CREDIT": "Album credits name the performers and other people who worked on the recording."
     }
   }
 }

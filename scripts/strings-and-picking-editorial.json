@@ -164,12 +164,12 @@
     "description": "Look closely at a violin bow through its hair, rosin, grip, and adjustable end fitting.",
     "cardDescription": "Look closely at a violin bow through its hair, rosin, grip, and adjustable end fitting.",
     "subtheme": "A Violin Bow in Its Case",
-    "focus": "The bow makes strings vibrate through friction; the instrument's bridge carries that vibration into its body.",
-    "solvingTip": "Separate parts of the bow from parts of the violin.",
+    "focus": "A violin bow has hair stretched along a wooden stick. The puzzle includes words for holding, moving, and adjusting it, plus two terms used by string players.",
+    "solvingTip": "Start with 1 Down, the container for the instrument, or 11 Across, the part held by the player. The two answers about adjusting the bow hair describe opposite actions.",
     "words": [
       [
         "ROSIN",
-        "Resin preparation rubbed on bow hair for grip"
+        "Sticky substance from tree resin rubbed on bow hair"
       ],
       [
         "FROG",
@@ -181,11 +181,11 @@
       ],
       [
         "SCREW",
-        "Turning fitting used to adjust bow-hair tension"
+        "Part turned to adjust how tightly the bow hair is stretched"
       ],
       [
         "BOW",
-        "Curved-stick tool drawn across a violin's strings"
+        "Stick strung with hair and drawn across a violin's strings"
       ],
       [
         "VIOLIN",
@@ -205,7 +205,7 @@
       ],
       [
         "STROKE",
-        "One drawn movement of the bow across a string"
+        "One movement of a bow across a violin string"
       ],
       [
         "STRING",
@@ -217,18 +217,18 @@
       ],
       [
         "TIGHTEN",
-        "Increase the tension of the bow hair"
+        "Make the bow hair more taut"
       ],
       [
         "LOOSEN",
-        "Reduce the tension of the bow hair"
+        "Make the bow hair less taut"
       ]
     ],
     "answerNotes": {
-      "ROSIN": "Rosin helps the bow hair catch and release the string during a stroke.",
-      "FROG": "Frog is the bow part, not an animal in this setting.",
+      "ROSIN": "Rosin helps the bow hair grip a violin string so that it vibrates.",
+      "FROG": "The frog is the fitting near the player's hand. One end of the bow hair is attached to it.",
       "HORSEHAIR": "Some bows use synthetic alternatives instead of horsehair.",
-      "SCREW": "The screw changes tension by moving the frog along the stick.",
+      "SCREW": "Turning the screw moves the bow's lower fitting and adjusts the stretch of its hair.",
       "BOW": "A bow produces vibration through friction rather than direct plucking."
     },
     "requiredAnswers": [

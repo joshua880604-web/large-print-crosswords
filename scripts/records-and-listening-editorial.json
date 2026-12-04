@@ -82,8 +82,8 @@
     "description": "Discover the artist credits, liner notes, and printed details surrounding a favorite album.",
     "cardDescription": "Discover the artist credits, liner notes, and printed details surrounding a favorite album.",
     "subtheme": "Reading an Album Cover",
-    "focus": "An album cover identifies the release, while liner notes can supply background and performer credits.",
-    "solvingTip": "Use the clue to tell a person's role from a printed section.",
+    "focus": "A record cover can show the artist, the album name, and a song list. Other printed details identify people who helped make the recording.",
+    "solvingTip": "Start with 9 Across, the album's name, or 8 Down, the printed sequence of songs. Their letters can help with the recording roles.",
     "words": [
       [
         "LINER",
@@ -91,7 +91,7 @@
       ],
       [
         "CREDIT",
-        "Printed acknowledgment naming a contributor to an album"
+        "Printed mention of a person's work on an album"
       ],
       [
         "PORTRAIT",
@@ -99,11 +99,11 @@
       ],
       [
         "TITLE",
-        "Name given to the album as a release"
+        "Name printed on the front of an album"
       ],
       [
         "PRODUCER",
-        "Person overseeing the creation of a recorded release"
+        "Person who helps guide how an album is recorded"
       ],
       [
         "COVER",
@@ -115,11 +115,11 @@
       ],
       [
         "LIST",
-        "Printed sequence naming the album's songs"
+        "Song names written one after another"
       ],
       [
         "PHOTO",
-        "Short word for a photographic image on the sleeve"
+        "Short word for a picture taken with a camera"
       ],
       [
         "DATE",
@@ -139,15 +139,15 @@
       ],
       [
         "ART",
-        "Visual design used on the record's packaging"
+        "Pictures and designs on an album cover"
       ]
     ],
     "answerNotes": {
       "LINER": "Liner notes can describe the music, performers, and circumstances of recording.",
-      "CREDIT": "Credits identify roles such as musician, writer, or producer.",
-      "PORTRAIT": "A portrait is one possible cover design, not a requirement for an album.",
+      "CREDIT": "Album credits name the performers and other people who worked on the recording.",
+      "PORTRAIT": "Some album covers show a picture of the singer or band.",
       "TITLE": "An album title can differ from the title of any individual song.",
-      "PRODUCER": "A producer's responsibilities vary between recordings and working arrangements."
+      "PRODUCER": "A producer may help choose songs, plan sessions, or shape the recorded sound. The job varies from one album to another."
     },
     "requiredAnswers": [
       "LINER"

@@ -237,36 +237,36 @@
     "description": "Read a recording desk through its faders, inputs, meters, and audio signal controls.",
     "cardDescription": "Read a recording desk through its faders, inputs, meters, and audio signal controls.",
     "subtheme": "At the Sound Engineer's Console",
-    "focus": "Gain adjusts signal level at an input stage; a fader is one control used when balancing a mix.",
-    "solvingTip": "Identify the visible controls before the signal-path words.",
+    "focus": "A recording desk combines sounds from microphones and instruments. This puzzle includes studio terms for its controls and connections.",
+    "solvingTip": "Try 1 Down, the wire that carries sound between pieces of equipment, or 3 Down, the control that silences one part of the recording.",
     "words": [
       [
         "ENGINEER",
-        "Studio worker managing the technical capture and handling of sound"
+        "Recording studio worker who sets up and runs the sound equipment"
       ],
       [
         "FADER",
-        "Sliding control used to adjust an audio level"
+        "Slider used to raise or lower the level of a recorded sound"
       ],
       [
         "INPUT",
-        "Connection or channel receiving an incoming audio signal"
+        "Connection through which sound enters the recording desk"
       ],
       [
         "GAIN",
-        "Control adjusting signal amplification at an audio stage"
+        "Amount by which an electrical sound signal is strengthened"
       ],
       [
         "METER",
-        "Display showing an audio signal's level"
+        "Display showing how strong a sound signal is"
       ],
       [
         "CONSOLE",
-        "Desk containing a set of audio mixing controls"
+        "Desk with controls for blending recorded sounds"
       ],
       [
         "CABLE",
-        "Flexible lead carrying an audio signal"
+        "Covered wire connecting pieces of sound equipment"
       ],
       [
         "MIC",
@@ -274,7 +274,7 @@
       ],
       [
         "MUTE",
-        "Silence a selected audio channel"
+        "Silence one part of a recording using a button"
       ],
       [
         "SOLO",
@@ -282,7 +282,7 @@
       ],
       [
         "PAN",
-        "Control placing sound toward the left or right channel"
+        "Control that places a recorded sound to the left or right"
       ],
       [
         "KNOB",
@@ -290,19 +290,19 @@
       ],
       [
         "OUTPUT",
-        "Connection carrying a signal away from the console"
+        "Connection through which sound leaves the recording desk"
       ],
       [
         "MIX",
-        "Combined balance of the recorded audio parts"
+        "Blend of voices and instruments in a recording"
       ]
     ],
     "answerNotes": {
       "ENGINEER": "Recording engineers use microphones and audio equipment to capture performances.",
       "FADER": "A fader differs physically from a rotary knob.",
-      "INPUT": "Input describes the signal's entry, while output describes its exit.",
+      "INPUT": "A microphone sends sound into the desk through an input. An output sends sound onward to a speaker or recorder.",
       "GAIN": "Gain and listening volume are related but are not always the same control.",
-      "METER": "A meter provides visual information to help avoid unwanted overload."
+      "METER": "A meter shows the sound level so the person recording can spot a signal that is too strong."
     },
     "requiredAnswers": [
       "ENGINEER"

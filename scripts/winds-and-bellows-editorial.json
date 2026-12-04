@@ -159,12 +159,12 @@
     "description": "Meet a saxophone through its bent tube, single reed, and the supports used by a player.",
     "cardDescription": "Meet a saxophone through its bent tube, single reed, and the supports used by a player.",
     "subtheme": "A Saxophone on Its Stand",
-    "focus": "Saxophones are woodwinds because of their sound-making mechanism, even though their bodies are usually metal.",
-    "solvingTip": "Start with the visible shape and support words.",
+    "focus": "This puzzle looks at a saxophone and the objects used to hold and play it. Some clues use instrument parts and saxophone sizes that a player may recognize.",
+    "solvingTip": "Start with 7 Down, the support used when the instrument is put down, or 3 Down, the band worn around the player's neck.",
     "words": [
       [
         "SAXOPHONE",
-        "Usually brass-bodied woodwind using a single reed"
+        "Jazz instrument usually made of brass and played with a single reed"
       ],
       [
         "NECK",
@@ -172,7 +172,7 @@
       ],
       [
         "STRAP",
-        "Band supporting the saxophone from the player's neck"
+        "Band worn around the neck to support the instrument"
       ],
       [
         "REED",
@@ -192,7 +192,7 @@
       ],
       [
         "KEY",
-        "Metal lever operating a saxophone tone-hole pad"
+        "Metal lever a player presses to open or close a sound hole"
       ],
       [
         "PAD",
@@ -216,13 +216,13 @@
       ],
       [
         "AIR",
-        "Breath supplying the energy for the reed's vibration"
+        "What the player blows into the instrument"
       ]
     ],
     "answerNotes": {
-      "SAXOPHONE": "Instrument families depend on sound production, not only the body's material.",
+      "SAXOPHONE": "A vibrating reed starts the sound in a saxophone. That is why it belongs to the woodwind family, even with a metal body.",
       "NECK": "The neck is removable on many common saxophone types.",
-      "STRAP": "The strap helps support weight rather than controlling pitch.",
+      "STRAP": "The strap helps carry the instrument's weight while the player holds it.",
       "REED": "A saxophone uses a single reed, like a clarinet.",
       "BELL": "The bell is one part of the air path and not a separate percussion instrument."
     },
