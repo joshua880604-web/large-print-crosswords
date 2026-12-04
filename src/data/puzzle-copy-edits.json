@@ -12781,5 +12781,87 @@
   "taking-care-of-small-supplies-2": {
     "revision": 1,
     "solvingTip": "Start with 3 Across, “With strong color that is easy to see.” Its second letter starts 4 Down."
+  },
+  "texas-scenes": {
+    "revision": 1,
+    "focus": "Texas Longhorn cattle give this ranch scene its Texas connection. Most clues describe animals, a rider's equipment, and objects used around a ranch.",
+    "solvingTip": "Start with 1 Down, the seat on a horse's back, or 9 Across, a group of cattle. Use those letters to help with a less familiar ranch word.",
+    "clues": {
+      "LONGHORN": "Texas cattle breed known for its widely spreading horns",
+      "CATTLE": "Farm animals that include cows and bulls",
+      "RANCH": "Large farm where cattle or horses are raised",
+      "REINS": "Straps a rider holds to guide a horse",
+      "STEER": "Male farm animal that was castrated and is often raised for beef",
+      "SPUR": "Small metal tool worn on a riding boot to signal a horse",
+      "LARIAT": "Rope with a loop used to catch cattle"
+    },
+    "notes": {
+      "LARIAT": "A lariat is also called a lasso. Its loop can be tightened around an animal.",
+      "BRAND": "A brand on a ranch animal shows who owns it."
+    }
+  },
+  "texas-scenes-2": {
+    "revision": 1,
+    "focus": "This puzzle mixes familiar plant parts with flower names associated with Texas spring landscapes. The longer flower names may be easier for readers who enjoy gardening.",
+    "solvingTip": "Try 1 Across, the season for many Texas wildflowers, and 6 Across, the part that holds a plant in the ground. Use Reveal letter if a flower name is unfamiliar.",
+    "clues": {
+      "PETAL": "One colorful part of a flower",
+      "BLOOM": "A flower that has opened",
+      "ROOT": "Plant part that holds a wildflower in the ground",
+      "SEED": "Small plant part that can grow into a new wildflower",
+      "STEM": "Stalk that supports a flower",
+      "TRAIL": "Walking path where you might see wildflowers"
+    },
+    "notes": {
+      "COREOPSIS": "Coreopsis plants often have daisy-shaped flowers with yellow petals. Tickseed is another common name.",
+      "BLUEBONNET": "Bluebonnets belong to the lupine group of plants and are familiar sights in Texas in spring."
+    }
+  },
+  "texas-scenes-3": {
+    "revision": 1,
+    "focus": "Pecans grow on Texas's state tree. This puzzle pairs that Texas connection with familiar words for preparing and serving a pie.",
+    "solvingTip": "Start with 1 Down, a sweet ingredient in the filling, or 7 Down, where the pie bakes. Those letters can help you fill in the kitchen words.",
+    "clues": {
+      "RECIPE": "Written directions for making a pie",
+      "APRON": "Covering worn over clothes to keep off flour and spills",
+      "OVEN": "Kitchen appliance in which a pie bakes",
+      "NUT": "Pecan or walnut, for example",
+      "CRUST": "Pastry forming the bottom and sides of a pie"
+    },
+    "notes": {
+      "RECIPE": "A recipe tells you the ingredients, amounts, and steps for making a dish."
+    }
+  },
+  "texas-scenes-4": {
+    "revision": 1,
+    "focus": "A Texas dance hall may feature country music, a two-step, or a waltz. This puzzle includes familiar instruments, dance names, and movements.",
+    "solvingTip": "Start with 7 Down, another name for a violin, or 3 Down, a change in the direction a dancer faces. Enter dance names without spaces or hyphens.",
+    "clues": {
+      "WESTERN": "Word paired with country in a familiar music label",
+      "ACCORDION": "Instrument played by squeezing bellows and pressing keys or buttons",
+      "POLKA": "Lively partner dance counted in two beats",
+      "RHYTHM": "Pattern of beats you follow while dancing",
+      "TURN": "Change in the direction a dancer faces",
+      "HEEL": "Back part of the foot below the ankle"
+    },
+    "notes": {
+      "TWOSTEP": "Two-step is written with a hyphen in ordinary text. Its seven letters go together in the grid.",
+      "FIDDLE": "A fiddle is a violin. The name is often used in country and folk music."
+    }
+  },
+  "texas-scenes-5": {
+    "revision": 1,
+    "focus": "The stops include Texas cities, the Alamo, and Big Bend National Park. This puzzle calls for some familiarity with Texas place names. Enter names without spaces.",
+    "solvingTip": "Try 3 Down, a drawing used to plan a trip, or 1 Down, the state capital. Enter names such as San Antonio with the spaces left out.",
+    "clues": {
+      "DALLAS": "North Texas city often paired with Fort Worth",
+      "AUSTIN": "Capital city of Texas",
+      "ROUTE": "Path planned for a road trip",
+      "MAP": "Drawing that shows roads, towns, and cities",
+      "BIGBEND": "Texas national park named for a curve in the Rio Grande, two words"
+    },
+    "notes": {
+      "BIGBEND": "The Rio Grande makes the bend that gives Big Bend National Park its name. Enter BIGBEND without the space."
+    }
   }
 }
